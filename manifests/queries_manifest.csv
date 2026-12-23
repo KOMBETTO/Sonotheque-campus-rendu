@@ -1,0 +1,9 @@
+id_requete,chemin_relatif,categorie_attendue,description
+Q01,audio/queries/q_01_oiseaux.wav,oiseaux,Requête oiseaux #1
+Q02,audio/queries/q_02_oiseaux.wav,oiseaux,Requête oiseaux #2
+Q03,audio/queries/q_03_pluie.wav,pluie,Requête pluie #1
+Q04,audio/queries/q_04_pluie.wav,pluie,Requête pluie #2
+Q05,audio/queries/q_05_circulation.wav,circulation,Requête circulation #1
+Q06,audio/queries/q_06_circulation.wav,circulation,Requête circulation #2
+Q07,audio/queries/q_07_portes.wav,portes,Requête portes #1
+Q08,audio/queries/q_08_portes.wav,portes,Requête portes #2

@@ -1,0 +1,4 @@
+﻿numpy
+soundfile
+faiss-cpu
+python-docx

@@ -1,0 +1,70 @@
+{
+  "verif_faiss_vs_numpy_q3": {
+    "faiss_ids": [
+      16,
+      20,
+      22,
+      28,
+      18
+    ],
+    "numpy_ids": [
+      16,
+      20,
+      22,
+      28,
+      18
+    ],
+    "exact_match_ids": true
+  },
+  "precision_at_5": {
+    "details": [
+      {
+        "requete": "Q01",
+        "categorie_attendue": "oiseaux",
+        "precision_at_5": 1.0
+      },
+      {
+        "requete": "Q02",
+        "categorie_attendue": "oiseaux",
+        "precision_at_5": 1.0
+      },
+      {
+        "requete": "Q03",
+        "categorie_attendue": "pluie",
+        "precision_at_5": 1.0
+      },
+      {
+        "requete": "Q04",
+        "categorie_attendue": "pluie",
+        "precision_at_5": 1.0
+      },
+      {
+        "requete": "Q05",
+        "categorie_attendue": "circulation",
+        "precision_at_5": 1.0
+      },
+      {
+        "requete": "Q06",
+        "categorie_attendue": "circulation",
+        "precision_at_5": 1.0
+      },
+      {
+        "requete": "Q07",
+        "categorie_attendue": "portes",
+        "precision_at_5": 0.6
+      },
+      {
+        "requete": "Q08",
+        "categorie_attendue": "portes",
+        "precision_at_5": 0.2
+      }
+    ],
+    "moyenne": 0.85
+  },
+  "tests_erreurs": {
+    "fichier_manquant_refuses": 1,
+    "doublon_count": 60,
+    "fk_invalide_rejete": true,
+    "requete_sans_resultat_len": 0
+  }
+}

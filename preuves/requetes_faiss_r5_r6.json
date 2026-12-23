@@ -1,0 +1,82 @@
+{
+  "r5": [
+    {
+      "id": 16,
+      "titre": "Pluie #01",
+      "categorie": "pluie",
+      "distance_l2": 0.0003594192676246166,
+      "chemin_relatif": "audio/pluie_01.wav"
+    },
+    {
+      "id": 20,
+      "titre": "Pluie #05",
+      "categorie": "pluie",
+      "distance_l2": 0.0004113091854378581,
+      "chemin_relatif": "audio/pluie_05.wav"
+    },
+    {
+      "id": 22,
+      "titre": "Pluie #07",
+      "categorie": "pluie",
+      "distance_l2": 0.00044902059016749263,
+      "chemin_relatif": "audio/pluie_07.wav"
+    },
+    {
+      "id": 28,
+      "titre": "Pluie #13",
+      "categorie": "pluie",
+      "distance_l2": 0.0004766664933413267,
+      "chemin_relatif": "audio/pluie_13.wav"
+    },
+    {
+      "id": 18,
+      "titre": "Pluie #03",
+      "categorie": "pluie",
+      "distance_l2": 0.0005822958191856742,
+      "chemin_relatif": "audio/pluie_03.wav"
+    }
+  ],
+  "r6_ok": [
+    {
+      "id": 16,
+      "titre": "Pluie #01",
+      "categorie": "pluie",
+      "date_enregistrement": "2026-04-16",
+      "distance_l2": 0.0003594192676246166,
+      "chemin_relatif": "audio/pluie_01.wav"
+    },
+    {
+      "id": 20,
+      "titre": "Pluie #05",
+      "categorie": "pluie",
+      "date_enregistrement": "2022-08-20",
+      "distance_l2": 0.00041130921454168856,
+      "chemin_relatif": "audio/pluie_05.wav"
+    },
+    {
+      "id": 22,
+      "titre": "Pluie #07",
+      "categorie": "pluie",
+      "date_enregistrement": "2024-10-22",
+      "distance_l2": 0.00044902059016749263,
+      "chemin_relatif": "audio/pluie_07.wav"
+    },
+    {
+      "id": 28,
+      "titre": "Pluie #13",
+      "categorie": "pluie",
+      "date_enregistrement": "2022-04-01",
+      "distance_l2": 0.00047666646423749626,
+      "chemin_relatif": "audio/pluie_13.wav"
+    },
+    {
+      "id": 18,
+      "titre": "Pluie #03",
+      "categorie": "pluie",
+      "date_enregistrement": "2020-06-18",
+      "distance_l2": 0.0005822957609780133,
+      "chemin_relatif": "audio/pluie_03.wav"
+    }
+  ],
+  "r6_empty": []
+}

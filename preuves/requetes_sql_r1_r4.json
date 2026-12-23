@@ -1,0 +1,141 @@
+{
+  "r1": [
+    {
+      "id": 25,
+      "code_stable": "SND-025",
+      "titre": "Pluie #10",
+      "auteur": "Service Environnement",
+      "date_enregistrement": "2019-01-25",
+      "duree_sec": 2.5,
+      "chemin_relatif": "audio/pluie_10.wav"
+    },
+    {
+      "id": 17,
+      "code_stable": "SND-017",
+      "titre": "Pluie #02",
+      "auteur": "Service Environnement",
+      "date_enregistrement": "2019-05-17",
+      "duree_sec": 2.5,
+      "chemin_relatif": "audio/pluie_02.wav"
+    },
+    {
+      "id": 26,
+      "code_stable": "SND-026",
+      "titre": "Pluie #11",
+      "auteur": "Atelier Acoustique",
+      "date_enregistrement": "2020-02-26",
+      "duree_sec": 2.5,
+      "chemin_relatif": "audio/pluie_11.wav"
+    },
+    {
+      "id": 18,
+      "code_stable": "SND-018",
+      "titre": "Pluie #03",
+      "auteur": "Atelier Acoustique",
+      "date_enregistrement": "2020-06-18",
+      "duree_sec": 2.5,
+      "chemin_relatif": "audio/pluie_03.wav"
+    },
+    {
+      "id": 27,
+      "code_stable": "SND-027",
+      "titre": "Pluie #12",
+      "auteur": "Campus Radio",
+      "date_enregistrement": "2021-03-27",
+      "duree_sec": 2.5,
+      "chemin_relatif": "audio/pluie_12.wav"
+    }
+  ],
+  "r2": [
+    {
+      "id": 1,
+      "code_stable": "SND-001",
+      "titre": "Oiseaux #01",
+      "categorie": "oiseaux",
+      "date_enregistrement": "2019-01-01",
+      "duree_sec": 2.5
+    },
+    {
+      "id": 49,
+      "code_stable": "SND-049",
+      "titre": "Portes #04",
+      "categorie": "portes",
+      "date_enregistrement": "2019-01-22",
+      "duree_sec": 2.5
+    },
+    {
+      "id": 25,
+      "code_stable": "SND-025",
+      "titre": "Pluie #10",
+      "categorie": "pluie",
+      "date_enregistrement": "2019-01-25",
+      "duree_sec": 2.5
+    },
+    {
+      "id": 41,
+      "code_stable": "SND-041",
+      "titre": "Circulation #11",
+      "categorie": "circulation",
+      "date_enregistrement": "2019-05-14",
+      "duree_sec": 2.5
+    },
+    {
+      "id": 17,
+      "code_stable": "SND-017",
+      "titre": "Pluie #02",
+      "categorie": "pluie",
+      "date_enregistrement": "2019-05-17",
+      "duree_sec": 2.5
+    }
+  ],
+  "r3": [
+    {
+      "categorie": "circulation",
+      "total": 15
+    },
+    {
+      "categorie": "oiseaux",
+      "total": 15
+    },
+    {
+      "categorie": "pluie",
+      "total": 15
+    },
+    {
+      "categorie": "portes",
+      "total": 15
+    }
+  ],
+  "r4": [
+    {
+      "id": 16,
+      "code_stable": "SND-016",
+      "titre": "Pluie #01",
+      "chemin_relatif": "audio/pluie_01.wav"
+    },
+    {
+      "id": 17,
+      "code_stable": "SND-017",
+      "titre": "Pluie #02",
+      "chemin_relatif": "audio/pluie_02.wav"
+    },
+    {
+      "id": 18,
+      "code_stable": "SND-018",
+      "titre": "Pluie #03",
+      "chemin_relatif": "audio/pluie_03.wav"
+    },
+    {
+      "id": 19,
+      "code_stable": "SND-019",
+      "titre": "Pluie #04",
+      "chemin_relatif": "audio/pluie_04.wav"
+    },
+    {
+      "id": 20,
+      "code_stable": "SND-020",
+      "titre": "Pluie #05",
+      "chemin_relatif": "audio/pluie_05.wav"
+    }
+  ]
+}

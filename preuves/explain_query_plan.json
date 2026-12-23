@@ -1,0 +1,8 @@
+[
+  {
+    "id": 3,
+    "parent": 0,
+    "notused": 0,
+    "detail": "SEARCH media USING INDEX idx_media_categorie (categorie_id=?)"
+  }
+]
